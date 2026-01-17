@@ -1,0 +1,336 @@
+.wrapper {
+    border: 1px solid black;
+    width: 1400px;
+   background-color: black;
+   margin: 0 auto;
+   
+}
+header p{
+    color: white;
+}
+header{
+    display: flex;
+    gap: 200px;
+ 
+}
+header img{
+    width: 50px;
+    height: 30px;
+}
+.mr img{
+    width: 100px;
+    height: 60px;
+}
+.mr {
+    left: 0;
+}
+.mn{
+    display: flex;
+    justify-content: center;
+}
+.mb{
+    right: 0;
+    display: flex;
+    justify-content: end;
+}
+.zalik{
+    position: relative;
+}
+.zalik img{
+    width: 1440px;
+    height: 600px;
+}
+
+.text{
+    position: absolute;
+}
+.text {
+ 
+ top: 120px;
+    color: white;
+}
+.text1{
+    font-size: 36px;
+    font-weight: 700;
+    left: 200px;
+    color: white;
+    bottom: 250px;
+    position: absolute;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    gap: 200px;
+}
+.text2{
+    left: 150px;
+    top: 750px;
+    position: absolute;
+     color: white;
+}
+.text3 button{
+    top: 820px;
+    left: 1250px;
+    background-color: red;
+    border-radius: 10px;
+    border: 2px solid rgb(255, 0, 0);
+    width: 200px;
+    height: 60px;
+    position: absolute;
+    color: white;
+}
+.ring img {
+    border: 5px solid red;
+    border-top-left-radius:300px ;
+    border-bottom-right-radius: 400px;
+}
+.ring{
+    left: 150px;
+    position: relative;
+}
+.cel img{
+    width: 400px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid blue;
+}
+.cel{
+    top: 1050px;
+    left: 490px;
+    position: absolute;
+}
+.mektep h1{
+    font-size: 36px;
+    color:white;
+
+}
+.mektep h4{
+
+   
+    color: white;
+}
+.mektep{
+    gap: 200px;
+    display: flex;
+    
+}
+.cr{
+   left: 400px;
+}
+.cr button{
+    
+}
+.card img{
+    width: 630px;
+    height: 550px;
+}
+.card h1{
+    color: white;
+}
+.card h1{
+    color:white;
+}
+.card h3{
+    color: white;
+}
+
+.bosco {
+    padding: 50px;
+    gap: 50px;
+    display: flex;
+}
+.trenki h1 {
+    justify-content: center;
+    left: 500;
+    font-size: 70px;
+    color: white;
+}
+
+
+
+
+
+.naprav img {
+    width: 300px;
+    height: 400px;
+}
+.fr img{
+    width: 300px;
+    height: 400px;
+}
+
+    .ren{
+        color: white;
+        font-size: 50px;
+    }
+    .naprav{
+        display: flex;
+    }
+    .niprav h1{
+        color: white;
+        font-size: 30px ;
+    }
+    .niprav{
+    display: flex;
+    gap: 250px;
+    }
+    .fr{
+        position: relative;
+    }
+    .s-text{
+        left: 250px;
+        top: 2800px;
+        position: absolute;
+    }
+    .kik{
+        position: relative;
+    }
+    .brav{
+        left: 520px;
+      top: 2800px;
+   position: absolute;
+    }
+    .mma{
+        position: relative;
+    }
+    .rab{
+        left: 860px;
+        top: 2800px;
+        position: absolute;
+    }
+
+.olik{
+    position: relative;
+}
+.crat{
+    left: 1150px;
+    top: 2800px;
+    position: absolute;
+}
+.card1{
+    background-color: #17171A;
+  color:white;
+  width: 250px;
+}
+.rospis{
+    padding: 50px;
+}
+.card1 button{
+background-color: red;
+    color: white;
+    border-radius:10px ;
+    width: 250px;
+    height: 60px;
+    border: none;
+}
+.cr button{
+    background-color: red;
+    color: white;
+    border-radius:10px ;
+    width: 200px;
+    height: 60px;
+}
+.rader{
+    color: white;
+    font-size: 30px;
+}
+.card2{
+    background-color: #17171A;
+  color:white;
+  width: 250px;
+}
+.card3{
+    background-color: #17171A;
+  color:white;
+  width: 250px;
+}.card4{
+    background-color: #17171A;
+  color:white;
+  width: 250px;
+}.card5{
+    background-color: #17171A;
+  color:white;
+  width: 250px;
+}.card6{
+    background-color: #17171A;
+  color:white;
+  width: 250px;
+}
+
+.card2 button{
+background-color: red;
+    color: white;
+    border-radius:10px ;
+    width: 250px;
+    height: 60px;
+    border: none;
+}.card3 button{
+background-color: red;
+    color: white;
+    border-radius:10px ;
+    width: 250px;
+    height: 60px;
+    border: none;
+}.card4 button{
+background-color: red;
+    color: white;
+    border-radius:10px ;
+    width: 250px;
+    height: 60px;
+    border: none;
+}.card5 button{
+background-color: red;
+    color: white;
+    border-radius:10px ;
+    width: 250px;
+    height: 60px;
+    border: none;
+}
+.card6 button{
+background-color: red;
+    color: white;
+    border-radius:10px ;
+    width: 250px;
+    height: 60px;
+    border: none;
+}
+.rospis{
+    gap: 5px;
+    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.ronaldo{
+    padding: 50px;
+    grid-template-columns:repeat(3,1fr) ;
+    display: grid;
+}
+.blog{
+    padding: 50px;
+}
+.blog img{
+    width: 410px;
+    height: 410px;
+}
+.mln{
+    gap: 20px;
+    grid-template-columns: repeat(3,1fr);
+    display: grid;
+}
+.br{
+    font-size: 30px;
+    color: white;
+}
+footer{
+    gap: 200px;
+    display: flex;
+    list-style: none;
+    padding: 50px;
+    color: white;
+}
+.link{
+    display: flex;
+    gap: 30px;
+}
+footer ul{
+    list-style: none;
+}
